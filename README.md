@@ -1,10 +1,10 @@
-# Monitor de depósito para Android
+# App Android: monitor de depósito
 
 [![Tecnologías](https://skillicons.dev/icons?i=java,androidstudio,gradle)](https://skillicons.dev)
 
 Aplicación Android nativa que monitoriza en tiempo real un depósito de agua, comunicándose por UDP con un servidor de telemetría.
 
-![Monitor de depósito para Android](docs/preview.jpg)
+![App Android: monitor de depósito](docs/preview.jpg)
 
 ## Qué hace
 
@@ -42,6 +42,7 @@ Abre la carpeta en Android Studio y ejecuta la app en un emulador o en un móvil
 | `app/src/main/java/.../MainActivity.java` | Pantalla principal |
 | `app/src/main/java/.../Telemetria.java` | Comunicación UDP con el servidor |
 | `app/src/main/res/layout/activity_main.xml` | Interfaz |
+| `docs/` | Ilustración de cabecera |
 
 > El servidor de telemetría no está incluido en este repo.
 
