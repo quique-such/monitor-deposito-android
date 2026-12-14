@@ -29,7 +29,7 @@ El servidor contesta con un JSON que la app convierte con Gson en estos campos:
 | `estadoGrifoEntrada` | sí o no | Grifo de entrada abierto o cerrado |
 | `estadoGrifoSalida` | sí o no | Grifo de salida abierto o cerrado |
 
-Si no hay respuesta en 3 segundos, avisa con «Sin respuesta» y vuelve a intentarlo. Las peticiones van en un hilo aparte, así que la pantalla se actualiza con `runOnUiThread`.
+Si no hay respuesta en 3 segundos, avisa con «Sin respuesta» y vuelve a intentarlo 6 segundos después. Las peticiones van en un hilo aparte, así que la pantalla se actualiza con `runOnUiThread`.
 
 ## Cómo ejecutarlo
 
